@@ -1,0 +1,240 @@
+{
+  "scenarios": [
+    {
+      "id": 1,
+      "name": "Chest Pain - STEMI",
+      "complaintType": "Chest Pain",
+      "transcript": "We were dispatched for a 62-year-old male with chest pain. Upon arrival at 1423 hours, patient was found sitting in a recliner, awake and alert but in obvious distress. Patient states he has crushing chest pain that started about 45 minutes ago while mowing the lawn. Pain is described as heavy pressure, radiating to his left arm and jaw. He rates the pain as 9 out of 10. Patient denies any relief with rest. Patient has a history of hypertension and high cholesterol. He takes lisinopril and atorvastatin daily. Allergies include penicillin which causes a rash. Initial vitals at 1425: blood pressure 168 over 94, heart rate 102, respiratory rate 22, oxygen saturation 94 percent on room air, blood glucose 142. Patient was diaphoretic and pale. Lung sounds clear bilaterally. We placed the patient on 4 liters nasal cannula, oxygen saturation improved to 98 percent. Started an 18-gauge IV in the left antecubital. Obtained a 12-lead ECG showing ST elevation in leads 2, 3, and AVF. Administered aspirin 324 milligrams chewed and swallowed at 1428. Administered nitroglycerin 0.4 milligrams sublingual at 1430. Patient states pain decreased to 7 out of 10 after nitroglycerin. Second set of vitals at 1435: blood pressure 152 over 88, heart rate 96, respiratory rate 18, oxygen saturation 98 percent on 4 liters, pain 7 out of 10. Called STEMI alert to Regional Medical Center. Transported code 3 to Regional Medical Center, arrived at 1448. Gave report to Dr. Johnson in the emergency department. Patient was taken directly to the cath lab. Care transferred without incident.",
+      "expectedFields": {
+        "chiefComplaint": "Chest pain",
+        "onset": "45 minutes ago while mowing lawn",
+        "quality": "Heavy pressure, crushing",
+        "radiation": "Left arm and jaw",
+        "severity": "9/10",
+        "allergies": "Penicillin (rash)",
+        "medications": "Lisinopril, atorvastatin",
+        "pastMedicalHistory": "Hypertension, high cholesterol",
+        "vitals": [
+          {
+            "timestamp": "1425",
+            "systolic": 168,
+            "diastolic": 94,
+            "heartRate": 102,
+            "respiratoryRate": 22,
+            "oxygenSaturation": 94,
+            "bloodGlucose": 142
+          },
+          {
+            "timestamp": "1435",
+            "systolic": 152,
+            "diastolic": 88,
+            "heartRate": 96,
+            "respiratoryRate": 18,
+            "oxygenSaturation": 98,
+            "painScore": 7
+          }
+        ],
+        "interventions": [
+          {
+            "type": "Oxygen Therapy",
+            "description": "4L NC",
+            "response": "SpO2 improved to 98%"
+          },
+          {
+            "type": "IV Access",
+            "description": "18g L AC"
+          },
+          {
+            "type": "Medication",
+            "medicationName": "Aspirin",
+            "dose": "324mg",
+            "route": "PO",
+            "response": "Administered"
+          },
+          {
+            "type": "Medication",
+            "medicationName": "Nitroglycerin",
+            "dose": "0.4mg",
+            "route": "SL",
+            "response": "Pain decreased to 7/10"
+          }
+        ],
+        "transportMode": "Code 3 ambulance",
+        "transportDestination": "Regional Medical Center",
+        "transportReason": "STEMI alert"
+      }
+    },
+    {
+      "id": 2,
+      "name": "Hypoglycemia",
+      "complaintType": "Diabetic Emergency",
+      "transcript": "Dispatched to a residence for an unconscious diabetic. Arrived on scene at 0832. Patient is a 54-year-old female found lying on the kitchen floor by her husband. Patient was initially unresponsive with a GCS of 8. Airway patent, breathing adequate. Husband states patient is diabetic and takes insulin. He says she complained of feeling weak this morning and then collapsed. Initial vitals at 0834: blood pressure 138 over 82, heart rate 118, respiratory rate 16, oxygen saturation 97 percent on room air. Blood glucose was 38. Patient was diaphoretic and had cool, clammy skin. We placed patient on oxygen at 2 liters nasal cannula. Started an 18-gauge IV in the right hand. Administered D50 25 grams IV push at 0837. Within 2 minutes, patient became alert and oriented. She stated she forgot to eat breakfast after taking her insulin. Repeat blood glucose at 0842 was 104. Patient refused further treatment and transport. Patient was alert and oriented times 3. We explained the risks of not going to the hospital including the possibility of blood sugar dropping again, risk of complications, and potential need for emergency care. Patient understood and verbalized understanding of all risks. Advised patient to eat a meal immediately and monitor blood sugar. Advised to call 911 if symptoms return. Patient's husband agreed to stay with patient and monitor her. Patient signed refusal form. Witness signature obtained from husband. Left patient in stable condition at 0850.",
+      "expectedFields": {
+        "chiefComplaint": "Unconscious diabetic",
+        "pastMedicalHistory": "Diabetes",
+        "medications": "Insulin",
+        "events": "Forgot to eat breakfast after taking insulin",
+        "vitals": [
+          {
+            "timestamp": "0834",
+            "systolic": 138,
+            "diastolic": 82,
+            "heartRate": 118,
+            "respiratoryRate": 16,
+            "oxygenSaturation": 97,
+            "bloodGlucose": 38,
+            "gcs": 8
+          },
+          {
+            "timestamp": "0842",
+            "bloodGlucose": 104
+          }
+        ],
+        "interventions": [
+          {
+            "type": "Medication",
+            "medicationName": "D50",
+            "dose": "25g",
+            "route": "IV",
+            "response": "Patient became alert and oriented within 2 minutes"
+          }
+        ],
+        "isRefusal": true,
+        "refusalDetails": {
+          "capacityAssessment": "Alert and oriented times 3",
+          "risksExplained": "Risks of blood sugar dropping again, complications, need for emergency care",
+          "advisedToCall911": true
+        }
+      }
+    },
+    {
+      "id": 3,
+      "name": "MVC with Trauma",
+      "complaintType": "MVC/Trauma",
+      "transcript": "Dispatched for a motor vehicle collision on Highway 45. Arrived on scene at 1615, scene was safe and secured by police. Single vehicle collision with moderate front-end damage. Patient is a 28-year-old female, restrained driver, airbag deployed. Patient found sitting in driver's seat, complaining of neck and chest pain. Patient denies loss of consciousness. States she was traveling about 45 miles per hour when a deer ran into the road and she swerved, hitting a tree. Chief complaint is neck pain and chest pain from the seatbelt. Patient denies any numbness, tingling, or weakness in extremities. Denies headache, nausea, or vomiting. Patient takes no medications. No known allergies. No significant past medical history. Initial vitals at 1618: blood pressure 132 over 76, heart rate 98, respiratory rate 18, oxygen saturation 99 percent on room air, pain 6 out of 10. Patient was placed in full spinal precautions with cervical collar and backboard due to mechanism of injury and complaint of neck pain. Examination revealed tenderness to cervical spine, chest wall tenderness across anterior chest consistent with seatbelt placement. No visible deformities. Lung sounds clear and equal bilaterally. Abdomen soft and non-tender. Extremities showed no deformity, pulses strong and equal. Transported to County General Hospital for evaluation. Reassessment vitals at 1628: blood pressure 128 over 74, heart rate 92, respiratory rate 16, oxygen saturation 99 percent on room air, pain 5 out of 10. Arrived at hospital 1635. Transferred patient to trauma team, report given to Dr. Martinez. Patient remained stable throughout transport.",
+      "expectedFields": {
+        "dispatchComplaint": "Motor vehicle collision",
+        "sceneDescription": "Single vehicle collision, moderate front-end damage, scene safe and secured by police",
+        "chiefComplaint": "Neck pain and chest pain from seatbelt",
+        "provocation": "Motor vehicle collision, swerved to avoid deer and hit tree",
+        "severity": "6/10",
+        "allergies": "None",
+        "medications": "None",
+        "pastMedicalHistory": "None",
+        "pertinentNegatives": "Denies loss of consciousness, numbness, tingling, weakness, headache, nausea, vomiting",
+        "primaryAssessment": "Tenderness to cervical spine, chest wall tenderness consistent with seatbelt. No deformities. Lungs clear and equal. Abdomen soft and non-tender. Extremities no deformity, strong equal pulses.",
+        "vitals": [
+          {
+            "timestamp": "1618",
+            "systolic": 132,
+            "diastolic": 76,
+            "heartRate": 98,
+            "respiratoryRate": 18,
+            "oxygenSaturation": 99,
+            "painScore": 6
+          },
+          {
+            "timestamp": "1628",
+            "systolic": 128,
+            "diastolic": 74,
+            "heartRate": 92,
+            "respiratoryRate": 16,
+            "oxygenSaturation": 99,
+            "painScore": 5
+          }
+        ],
+        "interventions": [
+          {
+            "type": "Spinal Immobilization",
+            "description": "Full spinal precautions with cervical collar and backboard",
+            "details": "Due to mechanism of injury and neck pain complaint"
+          }
+        ],
+        "transportMode": "Ambulance",
+        "transportDestination": "County General Hospital",
+        "transportReason": "Trauma evaluation"
+      }
+    },
+    {
+      "id": 4,
+      "name": "Overdose",
+      "complaintType": "Overdose/Poisoning",
+      "transcript": "Called to an apartment for an unresponsive person. Police on scene advised scene was safe. Arrived at 2142. Patient is a 32-year-old male found unresponsive on the couch. Bystanders state patient may have taken pills, empty pill bottles nearby. Patient unresponsive to verbal and painful stimuli. GCS 3. Respirations are slow and shallow at 6 per minute. Oxygen saturation 88 percent. Pupils are pinpoint and non-reactive. We immediately assisted ventilations with bag-valve mask on high-flow oxygen. Vitals at 2144: blood pressure 102 over 64, heart rate 52, respiratory rate 6, oxygen saturation 88 percent, blood glucose 98. Suspected opioid overdose based on presentation. Administered naloxone 2 milligrams intranasal at 2145. No response after 2 minutes. Administered second dose of naloxone 2 milligrams intranasal at 2147. Patient began to respond, respiratory rate increased to 14, oxygen saturation improved to 95 percent. Patient became combative and agitated. Patient refused further care. We explained that he needs to go to the hospital for evaluation and monitoring as naloxone effects may wear off. Patient stated he understood but still refused. Patient was alert but combative. Police assisted with scene safety. Due to altered mental status and recent narcotic use, we were unable to obtain proper refusal and patient was transported per medical direction. Arrived at City Hospital at 2158. Report given to ER staff. Patient remained agitated but respiratory status stable with oxygen saturation 96 percent on room air.",
+      "expectedFields": {
+        "chiefComplaint": "Unresponsive",
+        "sceneDescription": "Patient found unresponsive on couch, empty pill bottles nearby",
+        "primaryAssessment": "Unresponsive to verbal and painful stimuli, slow shallow respirations, pinpoint non-reactive pupils, suspected opioid overdose",
+        "vitals": [
+          {
+            "timestamp": "2144",
+            "systolic": 102,
+            "diastolic": 64,
+            "heartRate": 52,
+            "respiratoryRate": 6,
+            "oxygenSaturation": 88,
+            "bloodGlucose": 98,
+            "gcs": 3
+          }
+        ],
+        "interventions": [
+          {
+            "type": "Airway Management",
+            "description": "Bag-valve mask ventilation on high-flow oxygen",
+            "response": "Assisted respirations"
+          },
+          {
+            "type": "Medication",
+            "medicationName": "Naloxone",
+            "dose": "2mg",
+            "route": "IN",
+            "timestamp": "2145",
+            "response": "No response"
+          },
+          {
+            "type": "Medication",
+            "medicationName": "Naloxone",
+            "dose": "2mg",
+            "route": "IN",
+            "timestamp": "2147",
+            "response": "Respiratory rate increased to 14, SpO2 improved to 95%, patient became combative"
+          }
+        ],
+        "transportMode": "Ambulance",
+        "transportDestination": "City Hospital",
+        "transportReason": "Unable to obtain proper refusal due to altered mental status, transported per medical direction"
+      }
+    },
+    {
+      "id": 5,
+      "name": "Fall - Refusal",
+      "complaintType": "Fall",
+      "transcript": "Dispatched to a nursing home for a fall. Arrived at 1034. Patient is an 82-year-old female who fell while walking to the bathroom. Staff reports patient lost her balance and fell to the floor, landing on her right hip. Patient was found sitting on the floor, alert and oriented. Patient denies hitting her head or losing consciousness. Chief complaint is right hip pain. Patient has a history of osteoporosis, hypertension, and atrial fibrillation. Takes warfarin, metoprolol, and alendronate. Allergies to sulfa drugs. Initial vitals at 1036: blood pressure 148 over 82, heart rate 76 irregular, respiratory rate 16, oxygen saturation 95 percent on room air, pain 8 out of 10. Physical exam shows tenderness and swelling to right hip area. Right leg appears shortened and externally rotated compared to left. No open wounds. Distal pulses present and strong. Patient adamantly refuses transport. We explained the high likelihood of hip fracture and need for X-rays and treatment. Explained risks of remaining at facility including untreated fracture, complications, and increased pain. Patient states she does not want to go to the hospital and wants to stay at the nursing home. Patient was alert and oriented times 4 and demonstrated capacity to make informed decisions. Nursing staff present and agreed to monitor patient closely. Advised nursing staff to call 911 immediately if condition worsens. Patient and nursing supervisor signed refusal form. Left patient at 1045 with nursing staff monitoring.",
+      "expectedFields": {
+        "chiefComplaint": "Right hip pain after fall",
+        "onset": "While walking to bathroom",
+        "severity": "8/10",
+        "pastMedicalHistory": "Osteoporosis, hypertension, atrial fibrillation",
+        "medications": "Warfarin, metoprolol, alendronate",
+        "allergies": "Sulfa drugs",
+        "primaryAssessment": "Tenderness and swelling to right hip, right leg shortened and externally rotated, no open wounds, distal pulses present and strong",
+        "vitals": [
+          {
+            "timestamp": "1036",
+            "systolic": 148,
+            "diastolic": 82,
+            "heartRate": 76,
+            "respiratoryRate": 16,
+            "oxygenSaturation": 95,
+            "painScore": 8
+          }
+        ],
+        "isRefusal": true,
+        "refusalDetails": {
+          "capacityAssessment": "Alert and oriented times 4, demonstrated capacity to make informed decisions",
+          "risksExplained": "High likelihood of hip fracture, need for X-rays and treatment, untreated fracture complications, increased pain",
+          "advisedToCall911": true
+        }
+      }
+    }
+  ]
+}
